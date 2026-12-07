@@ -1,10 +1,12 @@
-# name = "Deepak"
+name = "Deepak"
 
-# def greet():
-#     # name = "varsha"
-#     return "Hello "+name
+def greet():
+    name = "varsha"
+    return "Hello "+name
 
-# print(greet())
+print(greet())
+
+
 
 
 # counter = 0 
@@ -41,14 +43,26 @@
 # print(n)
 
 
-# l = [1,2,3,4]
+l = [1,2,3,4]
 
-# def add_item(l,item):
-#     l.append(item)
-#     return l
+def add_item(l,item):
+    l.append(item)
+    return l
 
 
-# print(l)
+# print(l)/
+
+
+n = 10 
+
+def change_value(i):
+    n = i 
+    return n 
+
+print(n)
+change_value(5)
+print(n)
+
 
 # add_item(l,item=5)
 

@@ -79,5 +79,5 @@ print(l)
 
 print(len(l))
 print(sum(l))
-print(max(l))
-print(min(l))
+print(max(l))   
+print(min(l)) 
